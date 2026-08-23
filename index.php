@@ -27,6 +27,8 @@ $result = $conn->query($sql);
 
     <p style="text-align:center;">
         <a href="search.php">Places Search karanna</a>
+        | <a href="activities.php">Activities</a>
+        | <a href="donate.php">Donate</a>
     </p>
 
     <h2 style="text-align:center;">Ecotourism Places</h2>
